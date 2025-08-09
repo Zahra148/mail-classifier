@@ -1,0 +1,6 @@
+pandas
+numpy
+string
+scikit-learn
+matplotlib
+joblib
